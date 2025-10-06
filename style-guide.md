@@ -2,7 +2,7 @@
 
 ## Colors
 
-- Yellow: hsl(40, 98%, 82%)
+- Yellow: #fee0a4ff
 
 - White: hsl(0, 0%, 100%)
 

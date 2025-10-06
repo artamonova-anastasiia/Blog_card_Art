@@ -7,13 +7,194 @@
   
   <title>Practice 3</title>
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+   
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.google.com/specimen/Figtree" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    
   <style>
     .attribution { font-size: 11px; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
+    .attribution a { color: #fee0a4ff; }
+:root {
+    --clr-yellow: #fee0a4ff;
+    --clr-white: hsl(0, 0%, 100%);
+    --clr-gray-500: hsl(0, 0%, 42%);
+    --clr-gray-950: hsl(0, 0%, 7%);
+
+    --font-family-figtree: 'Figtree', sans-serif;
+    --fs-paragraph: 16px;
+}
+
+body {
+    background-color: var(--clr-yellow);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    font-family: var(--font-family-figtree);
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+
+    max-width: 350px;
+    width: 100%;
+    background-color: var(--clr-white);
+    border: 1px solid var(--clr-gray-950);
+    border-radius: 20px;
+    overflow: hidden;
+    
+   
+    box-shadow: 8px 8px 0 var(--clr-gray-950); 
+}
+
+
+.card__media {
+    padding: 25px 25px 0 25px; 
+    width: 100%;
+    height: auto;
+}
+
+.card__image {
+    width: 85%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    border-radius: 12px; 
+  object-position: 50% 30%;
+  object-fit: cover;
+  background-size: 220%;
+  background-position: 35% 40%;
+}
+
+
+.card__content {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card__category {
+ 
+    background-color: var(--clr-yellow);
+    color: var(--clr-gray-950);
+    font-weight: 800;
+    font-size: 0.9em;
+    padding: 4px 12px;
+    border-radius: 4px;
+    align-self: flex-start;
+    margin-bottom: 12px;
+}
+
+.card__date {
+
+    font-size: 0.85em;
+    color: var(--clr-gray-950); 
+    font-weight: 500;
+    margin-bottom: 12px;
+    display: block; 
+}
+
+
+.card__title {
+    
+    font-size: 1.5em;
+    font-weight: 800; 
+    margin: 0 0 12px 0;
+    color: var(--clr-gray-950);
+    text-decoration: none; 
+}
+
+.card__title a {
+  color: #000000; 
+  text-decoration: none;
+}
+
+.card__title a:hover {
+  color: #fee0a4ff;
+  text-decoration: none;
+}
+
+.card__excerpt {
+    
+    font-size: var(--fs-paragraph);
+    color: var(--clr-gray-500);
+    font-weight: 500;
+    line-height: 1.5;
+    margin: 0 0 20px 0;
+}
+
+.card__footer {
+    padding-top: 0;
+}
+
+.card__author-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.card_wrapper {
+  padding: 25px; 
+  background-color: #fff; 
+}
+
+.card_div {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  overflow: hidden;
+
+  background-image: url("assets/images/Blog\ Image.png");
+  background-repeat: no-repeat;
+  background-size: 360%;
+  background-position: 7% 3.5%;
+}
+
+.card__avatar {
+    width: 32px; 
+    height: 32px;
+    border-radius: 50%; 
+    object-fit: cover;
+}
+
+.card__author-name {
+    color: var(--clr-gray-950);
+    font-weight: 800;
+    font-size: 0.95em;
+}
   </style>
 </head>
 <body>
+       
+<article class="card">
+        <div class="card_wrapper">
+            <div class="card_div"></div>
+        </div>
 
+        <div class="card__content">
+            <span class="card__category">HTML & CSS</span>
+
+            <small class="card__date">Публікація 3 Жовтня 2025</small>
+
+           <h2 class="card__title">
+             <a href="my-link.html">Практична №3</a>
+            </h2>
+            
+            <p class="card__excerpt">
+                Мета практичної роботи полягає у тому, щоб налаштувати середовище розробки <b>VS Code</b>, а також реалізувати картку блогу для вдосконалення фундаментальних навичок з <b>HTML та CSS.</b>
+            </p>
+
+            <div class="card__footer">
+                <div class="card__author-info">
+                    <img src="assets/images/avatar-femail.png" alt="Аватар автора" class="card__avatar">
+                    <span class="card__author-name">Артамонова Анастасія</span>
+                </div>
+            </div>
+        </div>
+    </article>
 </body>
 </html>
